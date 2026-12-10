@@ -1,6 +1,7 @@
 # Sovereign-ScanVault — Scope Lock & Scaffold Contract
 
-Working name: `ScanVault` (isolated behind `kAppName` in `lib/core/constants.dart`).
+Name: `Sovereign ScanVault` (locked 10 Dec 2026, D-002; package
+`com.sovereign.scanvault`, behind `kAppName` in `lib/core/constants.dart`).
 Companion documents: `offline-pdf-scanner-validation-pack.pdf` (11 pages), `offline-pdf-scanner-mvp-spec.pdf` (22 pages), `GEMINI-HANDOFF.md`.
 
 ## Must Ship in v1 (M-01 to M-07)

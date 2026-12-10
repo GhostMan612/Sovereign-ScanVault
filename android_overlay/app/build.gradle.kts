@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.toxiccreationz.scanvault"
+    namespace = "com.sovereign.scanvault"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.toxiccreationz.scanvault"
+        applicationId = "com.sovereign.scanvault"
         minSdk = 26
         targetSdk = 35
         versionCode = flutter.versionCode

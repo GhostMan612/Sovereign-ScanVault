@@ -4,7 +4,7 @@
 1. `offline-pdf-scanner-validation-pack.pdf` (11 pages) — why this app, competitors, keywords, pricing test.
 2. `offline-pdf-scanner-mvp-spec.pdf` (22 pages) — the build contract. This handoff is a routing index to it, not a replacement.
 
-**Working name:** "ScanVault" is a placeholder behind a single code constant. Check Google Play and trademarks before committing to it.
+**Name:** "Sovereign ScanVault", package `com.sovereign.scanvault` — locked 10 Dec 2026 (D-002). Play listing search and trademark check still to do before the production listing.
 
 ## What to build
 
@@ -66,7 +66,7 @@ Scaffold a new Flutter repo for this app following the spec's module layout and 
 ## Open decisions (do not settle inside a PR or commit message)
 
 1. Specific GGUF summary model + delivery route (shared store at `Documents/.Sovereign_GGUFs` first, in-app download as fallback).
-2. Final app name ("ScanVault" is a placeholder).
+2. Trader-status review before the production application — Glenn declared non-trader in Play Console; revisit if this becomes a business.
 3. Trader-status review before the production application — Glenn declared non-trader in Play Console; revisit if this becomes a business.
 
 ## Launch gate (for later, not the scaffold)

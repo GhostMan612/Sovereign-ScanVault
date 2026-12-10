@@ -32,3 +32,32 @@ by appending a new entry that references it. Format:
 - **Supersedes:** none.
 - **Signature:** Author: Glenn — Model: n/a (human decision) —
   Timestamp: 2026-12-09 (date only; exact time not recorded).
+
+## D-002 — 2026-12-10 — Glenn
+
+- **Artifact / gate:** `lib/core/constants.dart`,
+  `android_overlay/app/build.gradle.kts`,
+  `android_overlay/app/src/main/AndroidManifest.xml`,
+  `bootstrap.ps1`; `SCOPE_LOCK.md`, `soul.md`, `memory.md`,
+  `GEMINI-HANDOFF.md` updated to match.
+- **Question:** What is the app's name and Android package ID
+  before running `bootstrap.ps1`?
+- **Previous decision:** D-001 — working name "ScanVault",
+  placeholder pending Play/trademark check; scaffold package
+  ID `com.toxiccreationz.scanvault` (Gemini's choice, not in
+  the spec).
+- **New decision:** App name **Sovereign ScanVault**, package
+  ID **com.sovereign.scanvault** (matching `com.sovereign.mantle`).
+  Play permanently locks the applicationId on first upload, so
+  this is decided before bootstrap, not after.
+- **Reason:** Glenn: "I said Sovereign ScanVault." The
+  fleet-aligned ID keeps the Play URL brand-neutral if the
+  display name ever changes, and matches the Sovereign fleet
+  naming (`com.sovereign.*`).
+- **Supersedes:** D-001 on the name only (the rest of D-001
+  stands). Play listing search and trademark check for
+  "Sovereign ScanVault" remain open before the production
+  listing — the name is locked for the repo and bootstrap,
+  not yet cleared for the store.
+- **Signature:** Author: Glenn — Model: n/a (human decision) —
+  Timestamp: 2026-12-10 (date only; exact time not recorded).

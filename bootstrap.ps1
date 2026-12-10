@@ -4,7 +4,7 @@
 $ErrorActionPreference = 'Stop'
 
 if (-not (Test-Path 'android')) {
-    flutter create --platforms=android --org=com.toxiccreationz --project-name=sovereign_scanvault .
+    flutter create --platforms=android --org=com.sovereign --project-name=sovereign_scanvault .
 }
 
 $gradleTarget = 'android\app\build.gradle.kts'

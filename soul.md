@@ -12,9 +12,10 @@ yet, and no `RULES.md`.
 
 ## Identity
 
-- **Sovereign-ScanVault** (working name "ScanVault" — placeholder
-  only, pending Google Play listing search and trademark check;
-  do not ship under it until that check is done). An offline
+- **Sovereign-ScanVault** (app name "Sovereign ScanVault", package
+  `com.sovereign.scanvault` — locked by Glenn 10 Dec 2026, D-002;
+  Play listing search and trademark check still to do before
+  production listing; do not ship under it until that check is done). An offline
   PDF scanner + AI for Android.
 - **Core promise:** scan paper to a clean searchable PDF, extract
   the totals and dates, and get a short summary — entirely on the

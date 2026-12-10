@@ -1,8 +1,8 @@
 // As Above, So Below. As Within, So Without.
 // The Future Dictates the Past and the Past is Always Present.
 
-const String kAppName = 'ScanVault';
-const String kPackageId = 'com.toxiccreationz.scanvault';
+const String kAppName = 'Sovereign ScanVault';
+const String kPackageId = 'com.sovereign.scanvault';
 
 const int kFreeScansPerMonth = 10;
 const int kFreeSummariesPerMonth = 3;

@@ -43,8 +43,9 @@ when they land.** This file carries only the slow-moving facts.
 - **No CI, no workflow, no LICENSE, no Play listing.**
 - **No summary model chosen.** The GGUF model and its
   delivery route are open decisions (spec §18).
-- **No final name.** "ScanVault" is a placeholder pending
-  Play and trademark checks.
+- **Name decided 10 Dec 2026 (D-002).** "Sovereign ScanVault",
+  package `com.sovereign.scanvault`. Play listing search and
+  trademark check still open before the production listing.
 
 ## Numbers that are gates (from the spec, untested until built)
 
@@ -76,8 +77,8 @@ when they land.** This file carries only the slow-moving facts.
 - **Summary model** — which small GGUF model, size/speed
   trade-off on the reference device; delivery: shared store
   first, in-app download as fallback.
-- **Final name** — Play + trademark checks for "ScanVault"
-  or a replacement brand carrying the same title keyword.
+- **Play + trademark checks for "Sovereign ScanVault"**
+  before the production listing.
 - **Trader status** — account currently declared non-trader;
   revisit before the production application if this becomes
   a business.
