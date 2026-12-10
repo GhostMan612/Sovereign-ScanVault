@@ -257,6 +257,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.14"
+  document_scan:
+    dependency: "direct main"
+    description:
+      name: document_scan
+      sha256: "4bf740f53245f10f92a84c8c5ecc2cfe860ccedc3af50488d09e5288fca1f008"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.5.0"
   drift:
     dependency: "direct main"
     description:
@@ -409,7 +417,7 @@ packages:
     source: hosted
     version: "4.1.2"
   image:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: image
       sha256: bc13f61f0f5cb77936e78ae5dae3800f442718dac5d2bc4654f03c239230ed0c

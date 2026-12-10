@@ -28,6 +28,34 @@ class DocumentQuad {
   });
 }
 
+class CapturedPage {
+  const CapturedPage({
+    required this.id,
+    required this.rawImagePath,
+    required this.output,
+    required this.quad,
+  });
+
+  final String id;
+  final String rawImagePath;
+  final CapturedPageOutput output;
+  final DocumentQuad quad;
+
+  CapturedPage copyWith({
+    String? id,
+    String? rawImagePath,
+    CapturedPageOutput? output,
+    DocumentQuad? quad,
+  }) {
+    return CapturedPage(
+      id: id ?? this.id,
+      rawImagePath: rawImagePath ?? this.rawImagePath,
+      output: output ?? this.output,
+      quad: quad ?? this.quad,
+    );
+  }
+}
+
 class CapturedPageOutput {
   final String displayImagePath;
   final String ocrGrayscaleImagePath;
