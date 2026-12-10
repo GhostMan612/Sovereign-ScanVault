@@ -3,13 +3,14 @@
 
 plugins {
     id("com.android.application")
-    id("kotlin-android")
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
 android {
     namespace = "com.sovereign.scanvault"
-    compileSdk = 35
+    compileSdk = maxOf(35, flutter.compileSdkVersion)
+    ndkVersion = flutter.ndkVersion
 
     defaultConfig {
         applicationId = "com.sovereign.scanvault"
@@ -24,10 +25,6 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
-    }
-
     packaging {
         jniLibs {
             useLegacyPackaging = false
@@ -39,6 +36,12 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
         }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
 
