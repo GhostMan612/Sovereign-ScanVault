@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "spec_reference": "offline-pdf-scanner-mvp-spec.pdf Appendix A",
+  "gates": {
+    "AT-04_receipts_total_min_correct": 16,
+    "AT-04_receipts_date_min_correct": 17,
+    "AT-04_receipts_count": 20
+  },
+  "receipts": [
+    {
+      "id": "R-01",
+      "category": "grocery",
+      "has_tax_and_change": true,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-02",
+      "category": "fuel",
+      "has_tax_and_change": true,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-03",
+      "category": "hardware",
+      "has_tax_and_change": true,
+      "thermal_faded": true,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-04",
+      "category": "pharmacy",
+      "has_tax_and_change": true,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-05",
+      "category": "restaurant",
+      "has_tax_and_change": true,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-06",
+      "category": "grocery",
+      "has_tax_and_change": true,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-07",
+      "category": "fuel",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-08",
+      "category": "hardware",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-09",
+      "category": "pharmacy",
+      "has_tax_and_change": false,
+      "thermal_faded": true,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-10",
+      "category": "restaurant",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-11",
+      "category": "grocery",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-12",
+      "category": "fuel",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-13",
+      "category": "hardware",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-14",
+      "category": "pharmacy",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-15",
+      "category": "restaurant",
+      "has_tax_and_change": false,
+      "thermal_faded": true,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-16",
+      "category": "grocery",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-17",
+      "category": "fuel",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-18",
+      "category": "hardware",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-19",
+      "category": "pharmacy",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "R-20",
+      "category": "restaurant",
+      "has_tax_and_change": false,
+      "thermal_faded": false,
+      "ocr_text": "",
+      "ground_truth": {
+        "total": null,
+        "date_iso": null,
+        "vendor": null
+      },
+      "status": "awaiting_transcription"
+    }
+  ],
+  "letters": [
+    {
+      "id": "L-01",
+      "orientation": "portrait",
+      "ocr_text": "",
+      "ground_truth": {
+        "date_iso": null,
+        "title": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "L-02",
+      "orientation": "landscape",
+      "ocr_text": "",
+      "ground_truth": {
+        "date_iso": null,
+        "title": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "L-03",
+      "orientation": "portrait",
+      "ocr_text": "",
+      "ground_truth": {
+        "date_iso": null,
+        "title": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "L-04",
+      "orientation": "landscape",
+      "ocr_text": "",
+      "ground_truth": {
+        "date_iso": null,
+        "title": null
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "L-05",
+      "orientation": "portrait",
+      "ocr_text": "",
+      "ground_truth": {
+        "date_iso": null,
+        "title": null
+      },
+      "status": "awaiting_transcription"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "C-01",
+      "pages": 3,
+      "is_at05_fixture": true,
+      "ocr_pages": [],
+      "ground_truth": {
+        "parties": [],
+        "key_amount_or_obligation": null,
+        "key_date_iso": null,
+        "summary_checklist": []
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "C-02",
+      "pages": 4,
+      "is_at05_fixture": false,
+      "ocr_pages": [],
+      "ground_truth": {
+        "parties": [],
+        "key_amount_or_obligation": null,
+        "key_date_iso": null,
+        "summary_checklist": []
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "C-03",
+      "pages": 4,
+      "is_at05_fixture": false,
+      "ocr_pages": [],
+      "ground_truth": {
+        "parties": [],
+        "key_amount_or_obligation": null,
+        "key_date_iso": null,
+        "summary_checklist": []
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "C-04",
+      "pages": 4,
+      "is_at05_fixture": false,
+      "ocr_pages": [],
+      "ground_truth": {
+        "parties": [],
+        "key_amount_or_obligation": null,
+        "key_date_iso": null,
+        "summary_checklist": []
+      },
+      "status": "awaiting_transcription"
+    },
+    {
+      "id": "C-05",
+      "pages": 4,
+      "is_at05_fixture": false,
+      "ocr_pages": [],
+      "ground_truth": {
+        "parties": [],
+        "key_amount_or_obligation": null,
+        "key_date_iso": null,
+        "summary_checklist": []
+      },
+      "status": "awaiting_transcription"
+    }
+  ],
+  "edge_cases": [
+    {
+      "id": "E-01",
+      "case": "full_page_photo_no_text",
+      "expected_at": "AT-11"
+    },
+    {
+      "id": "E-02",
+      "case": "upside_down_letter",
+      "expected_at": "AT-10"
+    },
+    {
+      "id": "E-03",
+      "case": "25_page_document",
+      "expected_at": "AT-12"
+    },
+    {
+      "id": "E-04",
+      "case": "low_light_receipt",
+      "expected_at": "AT-03"
+    },
+    {
+      "id": "E-05",
+      "case": "receipt_on_dark_table",
+      "expected_at": "AT-03"
+    }
+  ]
+}

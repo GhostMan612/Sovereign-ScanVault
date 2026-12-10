@@ -1,0 +1,20 @@
+# As Above, So Below. As Within, So Without.
+# The Future Dictates the Past and the Past is Always Present.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+  errors:
+    missing_required_param: error
+    missing_return: error
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    avoid_print: true
+    unawaited_futures: true

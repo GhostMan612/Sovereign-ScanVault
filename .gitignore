@@ -1,0 +1,9 @@
+# Flutter / Dart generated — never commit these.
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+.DS_Store
+# android/ is intentionally NOT ignored: bootstrap.ps1 generates it and it is committed.
