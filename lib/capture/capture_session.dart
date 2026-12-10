@@ -5,7 +5,6 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:camera/camera.dart';
-import 'package:document_scan/document_scan.dart';
 import 'package:flutter/foundation.dart';
 import 'package:permission_handler/permission_handler.dart';
 
@@ -27,7 +26,7 @@ class CaptureSession extends ChangeNotifier {
   final QuadStabilityTracker _stabilityTracker = QuadStabilityTracker();
 
   CameraController? _controller;
-  StreamController<ScanInput>? _frameController;
+  StreamController<CameraFrame>? _frameController;
   StreamSubscription<DocumentQuad?>? _detectionSubscription;
   bool _isCapturing = false;
   bool _isInitializing = false;
@@ -97,7 +96,7 @@ class CaptureSession extends ChangeNotifier {
     if (controller == null) {
       return;
     }
-    _frameController = StreamController<ScanInput>();
+    _frameController = StreamController<CameraFrame>();
     _detectionSubscription = _detector
         .detectFrames(_frameController!.stream)
         .listen(_onDetection);
@@ -106,21 +105,16 @@ class CaptureSession extends ChangeNotifier {
 
   void _onCameraImage(CameraImage image) {
     _updateLowLight(image);
-    final StreamController<ScanInput>? frames = _frameController;
+    final StreamController<CameraFrame>? frames = _frameController;
     if (frames == null || frames.isClosed) {
       return;
     }
     frames.add(
-      ScanInput.yuvFrame(
+      CameraFrame(
         width: image.width,
         height: image.height,
-        rotation: _sensorOrientation,
         yBytes: image.planes[0].bytes,
-        uBytes: image.planes[1].bytes,
-        vBytes: image.planes[2].bytes,
         yRowStride: image.planes[0].bytesPerRow,
-        uvRowStride: image.planes[1].bytesPerRow,
-        uvPixelStride: image.planes[1].bytesPerPixel ?? 1,
       ),
     );
   }

@@ -1,10 +1,26 @@
 // As Above, So Below. As Within, So Without.
 // The Future Dictates the Past and the Past is Always Present.
 
+import 'dart:typed_data';
+
 enum ScanFilterVariant {
   original,
   colour,
   blackAndWhite,
+}
+
+class CameraFrame {
+  const CameraFrame({
+    required this.width,
+    required this.height,
+    required this.yBytes,
+    required this.yRowStride,
+  });
+
+  final int width;
+  final int height;
+  final Uint8List yBytes;
+  final int yRowStride;
 }
 
 class QuadPoint {

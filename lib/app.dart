@@ -54,7 +54,7 @@ class ScanVaultApp extends StatelessWidget {
       fileRepository: FileRepository(),
     );
     _sharer = DocumentSharer();
-    final EdgeDetector detector = DocumentScanEdgeDetector();
+    final EdgeDetector detector = DartEdgeDetector();
     _session = CaptureSession(
       pipeline: ImageCapturePipeline(
         detector: detector,

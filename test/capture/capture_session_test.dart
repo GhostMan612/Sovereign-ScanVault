@@ -4,7 +4,6 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:document_scan/document_scan.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sovereign_scanvault/capture/capture_models.dart';
 import 'package:sovereign_scanvault/capture/capture_pipeline.dart';
@@ -44,7 +43,7 @@ class FakeDetector implements EdgeDetector {
   }
 
   @override
-  Stream<DocumentQuad?> detectFrames(Stream<ScanInput> frames) {
+  Stream<DocumentQuad?> detectFrames(Stream<CameraFrame> frames) {
     return const Stream<DocumentQuad?>.empty();
   }
 }
