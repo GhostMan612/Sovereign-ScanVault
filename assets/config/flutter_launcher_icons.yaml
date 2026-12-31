@@ -1,0 +1,10 @@
+# As Above, So Below. As Within, So Without.
+# The Future Dictates the Past and the Past is Always Present.
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icons/app_icon_1024.png"
+  adaptive_icon_background: "#0A0E0C"
+  adaptive_icon_foreground: "assets/icons/adaptive_foreground_1080.png"
+  adaptive_icon_monochrome: "assets/icons/monochrome_icon_1080.png"

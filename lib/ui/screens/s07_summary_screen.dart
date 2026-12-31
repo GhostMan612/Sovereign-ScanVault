@@ -3,6 +3,9 @@
 
 import 'package:flutter/material.dart';
 
+import '../../core/asset_paths.dart';
+import '../theme/sovereign_theme.dart';
+
 class S07SummaryScreen extends StatelessWidget {
   const S07SummaryScreen({super.key});
 
@@ -10,8 +13,31 @@ class S07SummaryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('S-07 Summary')),
-      body: const Center(
-        child: Text('S-07 Summary — scaffold stub'),
+      body: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Image.asset(
+                ScanVaultAssets.summaryAiBadge,
+                width: 128,
+                height: 128,
+              ),
+              const SizedBox(height: 16),
+              const Text(
+                'On-device - nothing uploaded',
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(height: 8),
+              const Text(
+                'S-07 Summary — scaffold stub',
+                style: TextStyle(color: SovereignTheme.textMuted),
+                textAlign: TextAlign.center,
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
