@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 
 import '../../capture/capture_models.dart';
 import '../../capture/capture_session.dart';
+import '../../core/asset_paths.dart';
 import '../routes.dart';
 
 class S02CameraScreen extends StatefulWidget {
@@ -110,6 +111,15 @@ class _S02CameraScreenState extends State<S02CameraScreen> {
                   fit: StackFit.expand,
                   children: [
                     CameraPreview(controller),
+                    IgnorePointer(
+                      child: Opacity(
+                        opacity: session.currentQuad == null ? 0.85 : 0.35,
+                        child: Image.asset(
+                          ScanVaultAssets.cameraHudOverlay,
+                          fit: BoxFit.fill,
+                        ),
+                      ),
+                    ),
                     CustomPaint(
                       painter: QuadOverlayPainter(
                         quad: session.currentQuad,

@@ -1,0 +1,8 @@
+# Add under `flutter:` in pubspec.yaml
+  assets:
+    - assets/icons/
+    - assets/logos/
+    - assets/splash/
+    - assets/loading/
+    - assets/backgrounds/
+    - assets/screens/

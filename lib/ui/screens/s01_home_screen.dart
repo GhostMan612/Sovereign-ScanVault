@@ -3,6 +3,7 @@
 
 import 'package:flutter/material.dart';
 
+import '../../core/asset_paths.dart';
 import '../../core/constants.dart';
 import '../../store/document_store.dart';
 import '../routes.dart';
@@ -55,7 +56,23 @@ class _S01HomeScreenState extends State<S01HomeScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text(kAppName),
+        title: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Image.asset(
+              ScanVaultAssets.logoEmblem,
+              width: 28,
+              height: 28,
+            ),
+            const SizedBox(width: 10),
+            const Flexible(
+              child: Text(
+                kAppName,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ],
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.folder_outlined),
@@ -72,7 +89,17 @@ class _S01HomeScreenState extends State<S01HomeScreen> {
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(14),
-                child: Text(statusText),
+                child: Row(
+                  children: [
+                    Expanded(child: Text(statusText)),
+                    const SizedBox(width: 12),
+                    Image.asset(
+                      ScanVaultAssets.airplaneModeBadge,
+                      height: 28,
+                      fit: BoxFit.contain,
+                    ),
+                  ],
+                ),
               ),
             ),
             const SizedBox(height: 16),
@@ -81,10 +108,24 @@ class _S01HomeScreenState extends State<S01HomeScreen> {
                 child: Center(child: CircularProgressIndicator()),
               )
             else if (_recent.isEmpty)
-              const Expanded(
+              Expanded(
                 child: Center(
-                  child: Text(
-                    'Point, scan to searchable PDF, stays on your phone.',
+                  child: SingleChildScrollView(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Image.asset(
+                          ScanVaultAssets.emptyLibrary,
+                          height: 180,
+                          fit: BoxFit.contain,
+                        ),
+                        const SizedBox(height: 12),
+                        const Text(
+                          'Point, scan to searchable PDF, stays on your phone.',
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               )

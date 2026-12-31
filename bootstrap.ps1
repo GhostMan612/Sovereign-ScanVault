@@ -38,8 +38,18 @@ New-Item -ItemType Directory -Path $mainActivityDir -Force | Out-Null
 Copy-Item -Path 'android_overlay\app\src\main\kotlin\com\sovereign\scanvault\MainActivity.kt' -Destination "$mainActivityTarget.tmp" -Force
 Move-Item -Path "$mainActivityTarget.tmp" -Destination $mainActivityTarget -Force
 
+if (Test-Path 'android_overlay\app\proguard-rules.pro') {
+    $proguardTarget = 'android\app\proguard-rules.pro'
+    Copy-Item -Path 'android_overlay\app\proguard-rules.pro' -Destination "$proguardTarget.tmp" -Force
+    Move-Item -Path "$proguardTarget.tmp" -Destination $proguardTarget -Force
+}
+
+if (Test-Path 'android_overlay\app\src\main\res') {
+    Copy-Item -Path 'android_overlay\app\src\main\res\*' -Destination 'android\app\src\main\res' -Recurse -Force
+}
+
 flutter pub get
 dart test test/extract/at04_field_extraction_test.dart test/summary/l2_l3_fallback_test.dart test/store/filename_sanitizer_test.dart
 
 Write-Host 'Scaffold verified. Stage explicitly with:'
-Write-Host 'git add pubspec.yaml pubspec.lock analysis_options.yaml SCOPE_LOCK.md bootstrap.ps1 lib/ test/ android/ android_overlay/'
+Write-Host 'git add pubspec.yaml pubspec.lock analysis_options.yaml SCOPE_LOCK.md bootstrap.ps1 assets/ lib/ test/ android/ android_overlay/'
